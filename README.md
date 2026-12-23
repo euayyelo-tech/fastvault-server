@@ -1,6 +1,6 @@
 # FastVault Server
 
-The server behind https://fastvault.app — Vaultwarden 1.37.3 with FastVault
+The server behind https://fastvault.app — Vaultwarden 1.37.5 with FastVault
 branding and an organisation seat cap. AGPL-3.0; see NOTICE.md for what was
 changed and LICENSE.txt for the licence. Upstream documentation applies:
 https://github.com/dani-garcia/vaultwarden/wiki
