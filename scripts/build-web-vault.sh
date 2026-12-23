@@ -2,7 +2,7 @@
 # Downloads the pinned prebuilt web vault and applies FastVault branding.
 # Output: ./web-vault (git-ignored), copied into the image by the Dockerfile.
 set -euo pipefail
-VER="${WEB_VAULT_VERSION:-v2026.7.0}"
+VER="${WEB_VAULT_VERSION:-v2026.10.1}"
 TAG="${IMAGE_TAG:-dev}"
 PY="$(command -v python3 || command -v python)"
 cd "$(dirname "$0")/.."
